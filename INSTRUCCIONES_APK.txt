@@ -1,0 +1,15 @@
+COMO OBTENER EL APK INSTALABLE DE MULTISUDOKU
+
+Este paquete contiene el proyecto Android y un flujo automático para compilar el APK en GitHub Actions.
+No incluye todavía un APK compilado.
+
+1. Entra a https://github.com y crea una cuenta o inicia sesión.
+2. Crea un repositorio nuevo (puede ser privado).
+3. Sube el CONTENIDO de este ZIP al repositorio, conservando la carpeta .github.
+4. Abre la pestaña Actions del repositorio.
+5. Selecciona 'Construir APK MultiSudoku' y pulsa 'Run workflow' (o espera a que termine el primer push).
+6. Cuando termine correctamente, abre la ejecución y descarga el artefacto 'MultiSudoku-APK'.
+7. Descomprime el artefacto en tu Android y abre app-debug.apk para instalarlo. Android puede pedirte autorizar la instalación desde esa fuente.
+
+NOTA: Es un APK de depuración para pruebas, no una versión firmada para publicar en Google Play.
+El archivo del APK lo genera GitHub Actions; este entorno no tiene Android SDK/Gradle para compilarlo aquí.
